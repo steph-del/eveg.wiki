@@ -35,3 +35,16 @@ L'application a été découpée en une série de contrôleurs. Chaque contrôle
 ### SyntaxonTbRestController.php
 ### SyntaxonTreeRestController.php
 ### VersioningController.php
+
+# BiblioBundle
+Il y a deux modes de gestions des documents sur eVeg : via AppBundle, les utilisateurs peuvent ajouter des documents (notamment pdf) pour chaque fiche végétation.
+Le BiblioBundle est indépendant des fiches eVeg. Il s'agit de constituer une bdd de référence proposant des documents complets.
+
+# PagesBundle
+The mini CMS pour la rédaction du contenu.
+
+# UserBundle
+Ce bundle permet l'implémentation de FOSUserBundle. Sa principale caractéristique est d'étendre la classe User de FOSUser.
+
+# UserRepartitionBundle
+En cours...

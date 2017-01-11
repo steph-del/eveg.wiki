@@ -41,7 +41,7 @@ Contrôleur gérant les fonctionnalités de comparaison entre deux fiches végé
 La gestion des fiches à comparer se fait en utilisant une variable de session 'eveg_compare' qui est un tableau contenant les id des fiches à comparer.
 
 Liste des fonctions et utilité :  
-**getNbItemsAction** : nombre d'items dans la variable de session 'eveg_compare' (2 items max).  
+**getNbItemsAction** : retourne le nombre d'items dans la variable de session 'eveg_compare' (2 items max).  
 **getItemsAction** : récupère les items.  
 **addItemAction** : ajoute un item dans la variable de session (si celle-ci n'est pas pleine et si l'item n'y est pas déjà listé).  
 **removeItemAction** : supprime un item de la variable globale.  

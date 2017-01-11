@@ -36,6 +36,34 @@ L'application a été découpée en une série de contrôleurs. Chaque contrôle
 ### SyntaxonTreeRestController.php
 ### VersioningController.php
 
+## DataFixtures
+Permet de remplir la bdd avec des données tests (créer des utilisateurs par ex.)
+
+## Entity
+Contient toutes les entités du bundle.
+...
+
+## EventListener
+...
+
+## Form
+...
+
+## Menu
+...
+
+## Resources
+...
+
+## Tests
+...
+
+## Twig
+...
+
+## Utils
+...
+
 # BiblioBundle
 Il y a deux modes de gestions des documents sur eVeg : via AppBundle, les utilisateurs peuvent ajouter des documents (notamment pdf) pour chaque fiche végétation.
 Le BiblioBundle est indépendant des fiches eVeg. Il s'agit de constituer une bdd de référence proposant des documents complets.

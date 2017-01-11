@@ -50,7 +50,7 @@ Liste des fonctions et utilité :
 
 ### DefaultController.php
 **v1RedirectionAction** : permet de gérer les redirections depuis eveg.fr (v1). Les pages eveg.fr?catminat=XX sont redirigées vers la route /app/YY. (XX = code CATMINAT, YY = id)  
-**indexAction** : retourne la vue d'accueil du site.  
+**indexAction** : retourne la vue 'accueil' du site.  
 **activityAction** : retourne la vue 'activités' du site.  
 **participateAction** : retourne la vue 'participer' du site.  
 **aboutAction** : retourne la vue 'à propos' du site.  

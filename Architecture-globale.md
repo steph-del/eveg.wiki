@@ -22,9 +22,9 @@ L'application a été découpée en une série de contrôleurs. Chaque contrôle
 
 Liste des fonctions et utilité :  
 **dashboardAction** : retourne la vue du Dashboard.  
-**usersAction** : retourne la vue listant les utilisateurs.  
-**editUserAction** : éditer un utilisateur.  
-**deleteUserAction** : supprimer un utilisateur.  
+**usersAction** : retourne la vue listant les utilisateurs. (à déplacer dans UserBundle)  
+**editUserAction** : éditer un utilisateur. (à déplacer dans UserBundle)  
+**deleteUserAction** : supprimer un utilisateur. (à déplacer dans UserBundle)  
 **devCatCodeAction** : function utilisée pour réaliser des tests. N'est plus utilisée.  
 **generateAllSlugAction** : génère les slugs pour chaque fiche végétation. Abandonné pour l'instant au vu des ressources nécessaires (à optimiser).  
 **getAllRoutesAction** : retourne toutes les routes qui contiennent la chaîne de caractère $prefix. Utilisé pour générere la liste des routes fournissant une API.  

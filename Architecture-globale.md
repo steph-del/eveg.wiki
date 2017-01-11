@@ -12,7 +12,7 @@ Liste des commandes utilisables depuis la ligne de commande.
 Cette commande a été utilisée pour l'import des données (tableaux excels, fichiers pdf, photos) de la première version d'eVeg.
 ### whatsUpEmailCommand.php
 Cette commande permet l'envoi automatisé de mails aux utilisateurs ayant souscrit à la newsletter.
-ex : `php app/console eveg:newsletter:last-uploads --month --users` envoie un mails avec la liste des fichiers ajoutés sur le site depuis un mois.
+ex : `php app/console eveg:newsletter:last-uploads --month --users` envoie un mail avec la liste des fichiers ajoutés sur le site depuis un mois.
 
 ## Controller
 L'application a été découpée en une série de contrôleurs. Chaque contrôleur traite plusieurs actions liées ou ayant une thématique commune (affichage des pages, interface d'administration, API, etc.)

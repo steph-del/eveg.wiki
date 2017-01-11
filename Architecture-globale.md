@@ -1,4 +1,4 @@
-L'application se compose de 5 bundles :
+L'application se compose de 5 bundles. Chacun traite une thématique différente (application, utilisateurs, CMS, etc.). Le choix d'avoir créé un bundle plutôt que d'intégrer ses fonctionnalités dans le bundle principal (AppBundle) est subjectif. Au fur et à mesure du développement, le bundle principal devenait trop gros pour s'y retrouver facilement, c'est pourquoi certaines fonctionnalités développées au début du projet sont intégrées dans le bundle principal alors qu'elles auraient peut-être mérité un bundle à part.
 
 # AppBundle
 C'est le bundle principal de l'application.
@@ -18,6 +18,7 @@ ex : `php app/console eveg:newsletter:last-uploads --month --users` envoie un ma
 L'application a été découpée en une série de contrôleurs. Chaque contrôleur traite plusieurs actions liées ou ayant une thématique commune (affichage des pages, interface d'administration, API, etc.)
 
 ### AdminController.php
+(aurait mérité un bundle à part)
 ### AlgoliaController.php
 ### CompareController.php
 ### DefaultController.php

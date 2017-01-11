@@ -19,16 +19,27 @@ L'application a été découpée en une série de contrôleurs. Chaque contrôle
 
 ### AdminController.php
 (aurait mérité un bundle à part)
+
 Liste des fonctions et utilité :
+
 **dashboardAction** Retourne la vue du Dashboard.
+
 **usersAction** Retourne la vue listant les utilisateurs.
+
 **editUserAction** Editer un utilisateur.
+
 **deleteUserAction** Supprimer un utilisateur.
+
 **devCatCodeAction** Function utilisée pour réaliser des tests. N'est plus utilisée.
+
 **generateAllSlugAction** Génère les slugs pour chaque fiche végétation. Abandonné pour l'instant au vu des ressources nécessaires (à optimiser).
+
 **getAllRoutesAction** Retourne toutes les routes qui contiennent la chaîne de caractère $prefix. Utilisé pour générere la liste des routes fournissant une API.
+
 **getDocumentsInfosAction** Retourne une vue partielle (fragment) donnant les principales informations sur les documents en ligne (les plus téléchargés par exemple). Cette fonction est appelée depuis la vue principale du dashboard.
+
 **listDocumentsAction** Retourne la vue listant les documents en ligne.
+
 **infosAction** Retourne la vue permettant de mettre à jour les différentes versions de l'appli et des bases. Gère le formulaire.
 
 ### AlgoliaController.php

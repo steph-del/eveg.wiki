@@ -20,31 +20,52 @@ L'application a été découpée en une série de contrôleurs. Chaque contrôle
 ### AdminController.php
 (aurait mérité un bundle à part)
 
-Liste des fonctions et utilité :
-
-**dashboardAction** Retourne la vue du Dashboard.
-
-**usersAction** Retourne la vue listant les utilisateurs.
-
-**editUserAction** Editer un utilisateur.
-
-**deleteUserAction** Supprimer un utilisateur.
-
-**devCatCodeAction** Function utilisée pour réaliser des tests. N'est plus utilisée.
-
-**generateAllSlugAction** Génère les slugs pour chaque fiche végétation. Abandonné pour l'instant au vu des ressources nécessaires (à optimiser).
-
-**getAllRoutesAction** Retourne toutes les routes qui contiennent la chaîne de caractère $prefix. Utilisé pour générere la liste des routes fournissant une API.
-
-**getDocumentsInfosAction** Retourne une vue partielle (fragment) donnant les principales informations sur les documents en ligne (les plus téléchargés par exemple). Cette fonction est appelée depuis la vue principale du dashboard.
-
-**listDocumentsAction** Retourne la vue listant les documents en ligne.
-
-**infosAction** Retourne la vue permettant de mettre à jour les différentes versions de l'appli et des bases. Gère le formulaire.
+Liste des fonctions et utilité :  
+**dashboardAction** : retourne la vue du Dashboard.  
+**usersAction** : retourne la vue listant les utilisateurs.  
+**editUserAction** : éditer un utilisateur.  
+**deleteUserAction** : supprimer un utilisateur.  
+**devCatCodeAction** : function utilisée pour réaliser des tests. N'est plus utilisée.  
+**generateAllSlugAction** : génère les slugs pour chaque fiche végétation. Abandonné pour l'instant au vu des ressources nécessaires (à optimiser).  
+**getAllRoutesAction** : retourne toutes les routes qui contiennent la chaîne de caractère $prefix. Utilisé pour générere la liste des routes fournissant une API.  
+**getDocumentsInfosAction** : retourne une vue partielle (fragment) donnant les principales informations sur les documents en ligne (les plus téléchargés par exemple). Cette fonction est appelée depuis la vue principale du dashboard.  
+**listDocumentsAction** : retourne la vue listant les documents en ligne.  
+**infosAction** : retourne la vue permettant de mettre à jour les différentes versions de l'appli et des bases. Gère le formulaire.  
 
 ### AlgoliaController.php
+Contrôleur  avec fonction unique dédiée à l'affichage de la page 'Algolia' dans le dashboard ainsi qu'à la gestion du formulaire permettant la mise à jour des données vers l'index d'Algolia de Tela botanica.
+Les clefs sont à placer dans les paramètres généraux de l'application. [Voir la doc](https://github.com/algolia/AlgoliaSearchBundle).
+
 ### CompareController.php
+Contrôleur gérant les fonctionnalités de comparaison entre deux fiches végétation.  
+La gestion des fiches à comparer se fait en utilisant une variable de session 'eveg_compare' qui est un tableau contenant les id des fiches à comparer.
+
+Liste des fonctions et utilité :  
+**getNbItemsAction** : nombre d'items dans la variable de session 'eveg_compare' (2 items max).  
+**getItemsAction** : récupère les items.  
+**addItemAction** : ajoute un item dans la variable de session (si celle-ci n'est pas pleine et si l'item n'y est pas déjà listé).  
+**removeItemAction** : supprime un item de la variable globale.  
+**emptyAction** : vide la variable globale.  
+**compareAction** : lance la comparaison et retourne la vue appropriée.  
+
 ### DefaultController.php
+**v1RedirectionAction** : permet de gérer les redirections depuis eveg.fr (v1). Les pages eveg.fr?catminat=XX sont redirigées vers la route /app/XX.  
+**indexAction** : retourne la vue d'accueil du site.  
+**activityAction** : retourne la vue 'activités' du site.  
+**participateAction** : retourne la vue 'participer' du site.  
+**aboutAction** : retourne la vue 'à propos' du site.  
+**contactAction** : retourne la vue 'contact' du site.  
+**legalNoticeAction** : retourne la vue 'mentions légales' du site.  
+**downloadPdfAction** : incrémente le nombre de téléchargement du fichier pdf et retourne le fichier.  
+**simpleViewAction** : à supprimer.  
+**startAction** : retourne la vue '/app'.  
+**showOneAction** : récupère les filtres de répartition, le syntaxon demandé et, selon que celui-ci est un synonyme, un pro-parte ou un syntaxon simple et retenu, retourne la vue appropriée (dans ce cas, on récupère également un bon nombre d'autres infos). C'est la fonction **principale** du site.  
+**setLanguageAction** : redirige vers la page d'accueil avec la locale demandée.  
+**panelOptionsAction** : retourne la vue partielle contenant les boutons des options disponibles dans l'en-tête de chaque fiche (faire un commentaire, comparer deux fiches).  
+**panelParticipateAction** : retourne la vue partielle 'Participer'.  
+**footerInfosAction** : retourne la vue partielle utilisée dans le footer.  
+**versionsAction** : retourne la vue 'Versions'.  
+
 ### FeedbackController.php
 ### ImportController.php
 ### RepartitionFilterController.php

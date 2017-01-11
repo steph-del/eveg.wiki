@@ -56,7 +56,7 @@ Liste des fonctions et utilité :
 **aboutAction** : retourne la vue 'à propos' du site.  
 **contactAction** : retourne la vue 'contact' du site.  
 **legalNoticeAction** : retourne la vue 'mentions légales' du site.  
-**downloadPdfAction** : incrémente le nombre de téléchargement du fichier pdf et retourne le fichier.  
+**downloadPdfAction** : incrémente le nombre de téléchargement du fichier pdf et retourne le fichier. (à déplacer dans SyntaxonFileController.php)  
 **simpleViewAction** : à supprimer.  
 **startAction** : retourne la vue '/app'.  
 **showOneAction** : récupère les filtres de répartition, le syntaxon demandé et, selon que celui-ci est un synonyme, un pro-parte ou un syntaxon simple et retenu, retourne la vue appropriée (dans ce cas, on récupère également un bon nombre d'autres infos). C'est la fonction **principale** du site.  

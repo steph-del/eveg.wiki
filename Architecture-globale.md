@@ -73,7 +73,13 @@ Contrôleur à fonction unique qui génère les formulaires de feedback, leur so
 Voir la page [mettre à jour les données](https://github.com/steph-del/eveg/wiki/M%C3%A0j-des-donn%C3%A9es-(baseveg,-baseflor))
 
 ### RepartitionFilterController.php
+Voir la page [Les filtres de répartition](https://github.com/steph-del/eveg/wiki/Les-filtres-de-r%C3%A9partition)
+
 ### RepartitionImageCacheController.php
+Lors du chargement d'une fiche végétation, [un script js](https://github.com/steph-del/eveg/blob/master/src/eveg/AppBundle/Resources/public/js/maps/cacheMap.js) permet de générer automatiquement un export des cartes de répartition sous forme d'image.  
+**imageExistsAction** : permet, via un appel Ajax, de vérifier qu'une carte donnée n'a pas déjà été générée  
+**saveRepartitionMapAction** : enregistre l'image générée  
+
 ### SitemapController.php
 ### SynsystemController.php
 ### SyntaxonCoreController.php

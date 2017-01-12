@@ -33,7 +33,7 @@ Liste des fonctions et utilité :
 **infosAction** : retourne la vue permettant de mettre à jour les différentes versions de l'appli et des bases. Gère le formulaire.  
 
 ### AlgoliaController.php
-Contrôleur  avec fonction unique dédiée à l'affichage de la page 'Algolia' dans le dashboard ainsi qu'à la gestion du formulaire permettant la mise à jour des données vers l'index d'Algolia de Tela botanica.
+Contrôleur avec fonction unique dédiée à l'affichage de la page 'Algolia' dans le dashboard ainsi qu'à la gestion du formulaire permettant la mise à jour des données vers l'index d'Algolia de Tela botanica.
 Les clefs sont à placer dans les paramètres généraux de l'application. [Voir la doc](https://github.com/algolia/AlgoliaSearchBundle).
 
 ### CompareController.php
@@ -67,7 +67,11 @@ Liste des fonctions et utilité :
 **versionsAction** : retourne la vue 'Versions'.  
 
 ### FeedbackController.php
+Contrôleur à fonction unique qui génère les formulaires de feedback, leur soumissions et l'envoi de mails.
+
 ### ImportController.php
+Voir la page [mettre à jour les données](https://github.com/steph-del/eveg/wiki/M%C3%A0j-des-donn%C3%A9es-(baseveg,-baseflor))
+
 ### RepartitionFilterController.php
 ### RepartitionImageCacheController.php
 ### SitemapController.php

@@ -77,15 +77,33 @@ Voir la page [Les filtres de répartition](https://github.com/steph-del/eveg/wik
 
 ### RepartitionImageCacheController.php
 Lors du chargement d'une fiche végétation, [un script js](https://github.com/steph-del/eveg/blob/master/src/eveg/AppBundle/Resources/public/js/maps/cacheMap.js) permet de générer automatiquement un export des cartes de répartition sous forme d'image.  
+La qualité des cartes n'est pas suffisante actuellement pour qu'elles soient exploitées.  
 **imageExistsAction** : permet, via un appel Ajax, de vérifier qu'une carte donnée n'a pas déjà été générée  
 **saveRepartitionMapAction** : enregistre l'image générée  
 
 ### SitemapController.php
+Génère le sitemap dynamique (accessible via /sitemap.xml).  
+
 ### SynsystemController.php
+...  
+
 ### SyntaxonCoreController.php
+Abandonné.  
+
 ### SyntaxonFileController.php
+Tout ce qui concerne la gestion des fichiers pour l'utilisateur.  
+**addFileAction** : génère le formulaire, sa soumission et retourne la vue.  
+**editFileAction**  
+**downloadFileAction** : incrémente le compteur des téléchargement pour le fichier et retourne le fichier.  
+**deleteFileAction**  
+**addFileLinkAction** : permet de lier un syntaxon à un fichier déjà uploadé.  
+
 ### SyntaxonHttpLinkController.php
+Idem que le SyntaxonFileController mais pour les liens http.  
+
 ### SyntaxonPhotoController.php
+Idem que le SyntaxonFileController mais pour les liens photos.  
+
 ### SyntaxonSearchController.php
 ### SyntaxonTbRestController.php
 ### SyntaxonTreeRestController.php

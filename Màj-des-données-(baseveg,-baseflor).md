@@ -28,9 +28,6 @@ Dans `eveg_baseveg_core`, les noms de végétations sont séparés des autorité
 
 Depuis le champ "Syntaxon" de baseveg, faire la séparation en deux colonnes distinctes.
 
-On peut s'aider en faisant un correspondance avec les anciennes versions importées ou en utilisant une macro Excel du type : 
-`INSERER CODE MACRO`
-
 Une fois la séparation effectuée, nettoyer les données des deux colonnes en utilisant les formules Excel
 - "EPURAGE" (supprime les retours à la ligne dans les cellules,
 - "SUPPRESPACES" (supprime les espaces inutiles en début et fin de cellules).
@@ -69,6 +66,8 @@ Ces colonnes peuvent être supprimées.
 Les en-têtes de colonnes du fichier baseveg doit être modifiées (voir les fichiers d'exemple).
 
 Chaque fichier thématique commence par une colonne indiquant l'identifiant unique. Celui-ci correspond à la colonne "code de ligne" de baseveg. C'est en fait un code nomenclatural.
+
+A noter : les identifiants unique (`id`) de la table `eveg_baseveg_core` sont strictement identiques aux identifiants uniques de la colonne "numéro de ligne") de baseveg. Lors de l'importation d'une nouvelle donnée dans `eveg_baseveg_core`, l'id est forcé par eVeg. Cela évite d'avoir un `id` différent du "numéro de ligne". Voir le code [ici](https://github.com/steph-del/eveg/blob/master/src/eveg/AppBundle/Controller/ImportController.php#L385).
 
 Enregistrer chaque fichier au format csv avec le `;` comme séparateur, le `"` comme séparateur de texte (optionnel), encodé en UTF8 avec les retours à la ligne en système UNIX (LF).
 

@@ -103,4 +103,17 @@ Travailler en local pour ne pas surcharger le serveur de production (les importa
 6. Supprimer les données indiquées dans le log et faire la migration des documents liés le cas échéant (à la main).
 7. Exporter la base de données locale et l'importer sur le serveur de prod.
 8. `php app/console lexik:maintenance:unlock`
-9. Prendre une bière !
+
+### Consolider les données chorologiques
+Les données chorologiques pour les grands types d'habitats ne sont pas renseignées dans baseveg. De même, il y a souvent des problèmes de cohérence entre la répartition d'un syntaxon et la répartition de ses unités supérieures. 
+
+Cela pose de réels problèmes dans eVeg, notamment via l'utilisation des filtres de répartition.
+
+Un exemple pour mieux comprendre : une association peut être mentionnée dans un département donné alors que l'alliance à laquelle elle appartient n'est pas présente dans ce même département.
+
+Deuxième exemple : un syntaxon est cité dans un ou plusieurs départements en France mais, dans la répartition européenne, la France n'est pas mentionnée.
+
+Les outils de fusion des données chorologiques ont été créés pour pallier à ces manques. 
+Le premier outil est à utiliser de façon récursive (en partant de l'association jusqu'au grand type d'habitat) afin de faire "remonter" les présence (ou présence à conrfimer) à l'unité supérieure si celle-ci ne mentionne aucune donnée de répartition.
+
+Le second outil de fusion permet de vérifier, niveau par niveau (afin de ne pas surcharger le serveur, qu'un syntaxon cité présent dans au moins un département de France ait une carte de répartition européenne mentionnant la France.
